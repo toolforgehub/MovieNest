@@ -2,33 +2,43 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MovieNest — Discover Movies & TV</title>
-<meta name="description" content="Discover trending movies, popular films, upcoming releases, ratings, cast details and official trailers on MovieNest.">
+<title>MovieNest | Movie Guides, Genres & Film Recommendations</title>
+<meta name="description" content="Explore original movie guides, film genres, Hollywood, Bollywood and South Indian cinema. Find thoughtful recommendations and discover what to watch next.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta name="theme-color" content="#f7f8fc">
 <link rel="canonical" href="https://toolforgehub.github.io/MovieNest/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
-<meta property="og:title" content="MovieNest — Discover Movies & TV">
-<meta property="og:description" content="Find your next movie night with MovieNest.">
-<meta property="og:type" content="website">
+<meta property="og:site_name" content="MovieNest"><meta property="og:type" content="website">
+<meta property="og:url" content="https://toolforgehub.github.io/MovieNest/">
+<meta property="og:title" content="MovieNest | Movie Guides & Film Recommendations">
+<meta property="og:description" content="Explore movie genres, cinema guides and thoughtful film recommendations.">
+<meta property="og:image" content="https://toolforgehub.github.io/MovieNest/assets/social-preview.svg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="MovieNest | Movie Guides & Film Recommendations"><meta name="twitter:description" content="Discover your next movie with original guides and cinema recommendations.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"MovieNest","url":"https://toolforgehub.github.io/MovieNest/","description":"Original movie guides, cinema explainers and film recommendations.","potentialAction":{"@type":"SearchAction","target":"https://toolforgehub.github.io/MovieNest/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 </head>
 <body>
-<header class="topbar"><a class="brand" href="./"><span class="brand-mark">M</span><span>Movie<span class="accent">Nest</span></span></a>
-<nav><a href="#trending">Trending</a><a href="#popular">Popular</a><a href="#upcoming">Upcoming</a><a href="about.html">About</a></nav>
-<button class="settings-btn" id="settings-open">API Settings</button></header>
+<header class="topbar"><a class="brand" href="./" aria-label="MovieNest home"><span class="brand-mark">M</span><span>Movie<span class="accent">Nest</span></span></a>
+<nav aria-label="Main navigation"><a href="#explore">Explore</a><a href="#guides">Movie Guides</a><a href="about.html">About</a></nav>
+<a class="settings-btn" href="#guides">Explore Guides</a></header>
 <main>
-<section class="hero"><div class="hero-copy"><span class="eyebrow">YOUR NEXT MOVIE NIGHT STARTS HERE</span><h1>Find a story<br><em>worth watching.</em></h1><p>Explore movies, discover hidden gems, and find official trailers and viewing information.</p>
-<form id="search-form" class="search"><span>⌕</span><input id="search-input" type="search" placeholder="Search movies, actors or titles…" aria-label="Search movies"><button>Search</button></form>
-<div class="hero-note">A better way to discover what to watch next.</div></div><div class="hero-art"><div class="poster-stack"><div class="poster p1">✦</div><div class="poster p2">◈</div><div class="poster p3">✧</div><div class="poster p4">M</div></div><div class="art-caption">Explore. Discover. Enjoy.</div></div></section>
-<div id="status" class="status" role="status">Add your TMDB API key in API Settings to load live movie data.</div>
-<section id="search-section" class="movie-section hidden"><div class="section-heading"><div><span class="eyebrow">YOUR RESULTS</span><h2>Search results</h2></div></div><div id="search-results" class="movie-grid"></div></section>
-<section id="trending" class="movie-section"><div class="section-heading"><div><span class="eyebrow">WHAT EVERYONE IS WATCHING</span><h2>Trending this week</h2></div><span class="section-tag">01 / TRENDING</span></div><div id="trending-grid" class="movie-grid"></div></section>
-<section id="popular" class="movie-section"><div class="section-heading"><div><span class="eyebrow">CROWD FAVOURITES</span><h2>Popular movies</h2></div><span class="section-tag">02 / POPULAR</span></div><div id="popular-grid" class="movie-grid"></div></section>
-<section id="upcoming" class="movie-section"><div class="section-heading"><div><span class="eyebrow">COMING SOON</span><h2>Upcoming releases</h2></div><span class="section-tag">03 / UPCOMING</span></div><div id="upcoming-grid" class="movie-grid"></div></section>
-<section class="discovery-note"><div class="note-icon">✦</div><div><h3>More than just a movie list.</h3><p>Explore story summaries, ratings, cast information, official trailers and regional provider links where available.</p></div></section>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">A HOME FOR MOVIE LOVERS</span><h1>Find a story<br><em>worth watching.</em></h1><p>Explore cinema across genres and industries with clear, original guides designed to help you choose your next watch.</p>
+<form id="search-form" class="search" role="search"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search movie guides and genres…" aria-label="Search movie guides"><button type="submit">Search</button></form>
+<div class="hero-note">Independent film discovery. No movie files or streams hosted here.</div></div><div class="hero-art" aria-hidden="true"><div class="poster-stack"><div class="poster p1">✦</div><div class="poster p2">◈</div><div class="poster p3">✧</div><div class="poster p4">M</div></div><div class="art-caption">Explore. Discover. Enjoy.</div></div></section>
+<section id="explore" class="movie-section"><div class="section-heading"><div><span class="eyebrow">EXPLORE CINEMA</span><h2>Discover by film industry</h2></div><span class="section-tag">START EXPLORING</span></div>
+<div class="guide-grid">
+<a class="guide-card" href="hollywood-movies.html"><span class="guide-icon">✦</span><h3>Hollywood Movies</h3><p>Explore American cinema, major genres and ways to find films that fit your mood.</p><span class="read-link">Explore Hollywood →</span></a>
+<a class="guide-card" href="bollywood-movies.html"><span class="guide-icon">✧</span><h3>Bollywood Movies</h3><p>A starting point for Hindi-language cinema, from romance and comedy to thrillers.</p><span class="read-link">Explore Bollywood →</span></a>
+<a class="guide-card" href="south-indian-movies.html"><span class="guide-icon">◈</span><h3>South Indian Cinema</h3><p>Get familiar with Tamil, Telugu, Malayalam and Kannada film industries.</p><span class="read-link">Explore South Indian films →</span></a>
+</div></section>
+<section id="guides" class="movie-section"><div class="section-heading"><div><span class="eyebrow">EDITORIAL PICKS</span><h2>Movie guides & recommendations</h2></div><span class="section-tag">READ & DISCOVER</span></div>
+<div class="guide-grid" id="guide-list">
+<a class="guide-card" data-search="thriller suspense mystery crime movies" href="best-thriller-movies.html"><span class="guide-icon">⌁</span><h3>How to Choose a Great Thriller</h3><p>Understand suspense, mystery and crime thrillers—and find the style you enjoy.</p><span class="read-link">Read the guide →</span></a>
+<a class="guide-card" data-search="science fiction sci fi space future time travel" href="best-sci-fi-movies.html"><span class="guide-icon">◎</span><h3>A Beginner’s Guide to Sci‑Fi</h3><p>From space adventures to thoughtful stories about technology and time.</p><span class="read-link">Read the guide →</span></a>
+<a class="guide-card" data-search="movie genres guide action comedy drama horror romance animation" href="movie-genres-guide.html"><span class="guide-icon">▤</span><h3>Movie Genres Explained</h3><p>A simple guide to popular film genres, their differences and what to expect.</p><span class="read-link">Read the guide →</span></a>
+</div><p id="no-results" class="empty hidden">No matching guides. Try another search.</p></section>
+<section class="discovery-note"><div class="note-icon">✦</div><div><h3>Discover responsibly.</h3><p>MovieNest publishes independent editorial guides and links to official third-party sources. We do not host or distribute copyrighted films.</p></div></section>
 </main>
-<footer><a class="brand" href="./"><span class="brand-mark">M</span><span>Movie<span class="accent">Nest</span></span></a><p>Independent movie discovery and information.</p><div class="footer-links"><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a></div><small>MovieNest is not affiliated with any film studio or streaming platform. This product uses the TMDB API but is not endorsed or certified by TMDB.</small></footer>
-<div id="settings-modal" class="overlay hidden"><div class="dialog"><button class="close" data-close="settings-modal">×</button><span class="eyebrow">CONNECT MOVIE DATA</span><h2>API settings</h2><p>Enter a TMDB v3 API key to load live movie information. The key is saved only in this browser.</p><label for="api-key">TMDB API key</label><input id="api-key" type="password" placeholder="Paste your v3 API key"><div class="dialog-actions"><a href="https://www.themoviedb.org/settings/api" target="_blank" rel="noopener">Get an API key ↗</a><button id="save-key">Save & load movies</button></div><p class="fine-print">Do not paste your TMDB account password or private v4 bearer token. Browser keys are visible to visitors. Check TMDB's current licensing terms before using the API commercially or displaying ads.</p></div></div>
-<div id="detail-modal" class="overlay hidden"><div class="dialog detail-dialog"><button class="close" data-close="detail-modal">×</button><div id="detail-content"></div></div></div>
-<script src="assets/app.js"></script>
+<footer><a class="brand" href="./"><span class="brand-mark">M</span><span>Movie<span class="accent">Nest</span></span></a><p>Independent movie guides and cinema discovery.</p><div class="footer-links"><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></div><small>MovieNest is an independent editorial website and is not affiliated with film studios or streaming services. All trademarks belong to their respective owners.</small></footer>
+<script src="assets/app.js" defer></script>
 </body></html>
