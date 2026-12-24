@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MovieNest — Discover Movies & TV</title>
+<meta name="description" content="Discover trending movies, popular films, upcoming releases, ratings, cast details and official trailers on MovieNest.">
+<meta name="theme-color" content="#f7f8fc">
+<link rel="canonical" href="https://toolforgehub.github.io/MovieNest/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<meta property="og:title" content="MovieNest — Discover Movies & TV">
+<meta property="og:description" content="Find your next movie night with MovieNest.">
+<meta property="og:type" content="website">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">M</span><span>Movie<span class="accent">Nest</span></span></a>
+<nav><a href="#trending">Trending</a><a href="#popular">Popular</a><a href="#upcoming">Upcoming</a><a href="about.html">About</a></nav>
+<button class="settings-btn" id="settings-open">API Settings</button></header>
+<main>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">YOUR NEXT MOVIE NIGHT STARTS HERE</span><h1>Find a story<br><em>worth watching.</em></h1><p>Explore movies, discover hidden gems, and find official trailers and viewing information.</p>
+<form id="search-form" class="search"><span>⌕</span><input id="search-input" type="search" placeholder="Search movies, actors or titles…" aria-label="Search movies"><button>Search</button></form>
+<div class="hero-note">A better way to discover what to watch next.</div></div><div class="hero-art"><div class="poster-stack"><div class="poster p1">✦</div><div class="poster p2">◈</div><div class="poster p3">✧</div><div class="poster p4">M</div></div><div class="art-caption">Explore. Discover. Enjoy.</div></div></section>
+<div id="status" class="status" role="status">Add your TMDB API key in API Settings to load live movie data.</div>
+<section id="search-section" class="movie-section hidden"><div class="section-heading"><div><span class="eyebrow">YOUR RESULTS</span><h2>Search results</h2></div></div><div id="search-results" class="movie-grid"></div></section>
+<section id="trending" class="movie-section"><div class="section-heading"><div><span class="eyebrow">WHAT EVERYONE IS WATCHING</span><h2>Trending this week</h2></div><span class="section-tag">01 / TRENDING</span></div><div id="trending-grid" class="movie-grid"></div></section>
+<section id="popular" class="movie-section"><div class="section-heading"><div><span class="eyebrow">CROWD FAVOURITES</span><h2>Popular movies</h2></div><span class="section-tag">02 / POPULAR</span></div><div id="popular-grid" class="movie-grid"></div></section>
+<section id="upcoming" class="movie-section"><div class="section-heading"><div><span class="eyebrow">COMING SOON</span><h2>Upcoming releases</h2></div><span class="section-tag">03 / UPCOMING</span></div><div id="upcoming-grid" class="movie-grid"></div></section>
+<section class="discovery-note"><div class="note-icon">✦</div><div><h3>More than just a movie list.</h3><p>Explore story summaries, ratings, cast information, official trailers and regional provider links where available.</p></div></section>
+</main>
+<footer><a class="brand" href="./"><span class="brand-mark">M</span><span>Movie<span class="accent">Nest</span></span></a><p>Independent movie discovery and information.</p><div class="footer-links"><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a></div><small>MovieNest is not affiliated with any film studio or streaming platform. This product uses the TMDB API but is not endorsed or certified by TMDB.</small></footer>
+<div id="settings-modal" class="overlay hidden"><div class="dialog"><button class="close" data-close="settings-modal">×</button><span class="eyebrow">CONNECT MOVIE DATA</span><h2>API settings</h2><p>Enter a TMDB v3 API key to load live movie information. The key is saved only in this browser.</p><label for="api-key">TMDB API key</label><input id="api-key" type="password" placeholder="Paste your v3 API key"><div class="dialog-actions"><a href="https://www.themoviedb.org/settings/api" target="_blank" rel="noopener">Get an API key ↗</a><button id="save-key">Save & load movies</button></div><p class="fine-print">Do not paste your TMDB account password or private v4 bearer token. Browser keys are visible to visitors. Check TMDB's current licensing terms before using the API commercially or displaying ads.</p></div></div>
+<div id="detail-modal" class="overlay hidden"><div class="dialog detail-dialog"><button class="close" data-close="detail-modal">×</button><div id="detail-content"></div></div></div>
+<script src="assets/app.js"></script>
+</body></html>

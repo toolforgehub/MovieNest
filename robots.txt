@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toolforgehub.github.io/MovieNest/sitemap.xml
