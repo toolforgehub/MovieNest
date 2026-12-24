@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://toolforgehub.github.io/MovieNest/</loc></url>
+<url><loc>https://toolforgehub.github.io/MovieNest/hollywood-movies.html</loc></url>
+<url><loc>https://toolforgehub.github.io/MovieNest/bollywood-movies.html</loc></url>
+<url><loc>https://toolforgehub.github.io/MovieNest/south-indian-movies.html</loc></url>
+<url><loc>https://toolforgehub.github.io/MovieNest/best-thriller-movies.html</loc></url>
+<url><loc>https://toolforgehub.github.io/MovieNest/best-sci-fi-movies.html</loc></url>
+<url><loc>https://toolforgehub.github.io/MovieNest/movie-genres-guide.html</loc></url>
 <url><loc>https://toolforgehub.github.io/MovieNest/about.html</loc></url>
 <url><loc>https://toolforgehub.github.io/MovieNest/privacy.html</loc></url>
 <url><loc>https://toolforgehub.github.io/MovieNest/disclaimer.html</loc></url>
+<url><loc>https://toolforgehub.github.io/MovieNest/contact.html</loc></url>
 </urlset>
