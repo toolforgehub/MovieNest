@@ -2,43 +2,84 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MovieNest | Movie Guides, Genres & Film Recommendations</title>
-<meta name="description" content="Explore original movie guides, film genres, Hollywood, Bollywood and South Indian cinema. Find thoughtful recommendations and discover what to watch next.">
+<title>MovieNest — Discover Great Movies to Watch</title>
+<meta name="description" content="Discover great movies across Hollywood, Bollywood and world cinema. Explore curated film picks, browse by genre and find your next movie with MovieNest.">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-<meta name="theme-color" content="#f7f8fc">
-<link rel="canonical" href="https://toolforgehub.github.io/MovieNest/">
+<meta name="theme-color" content="#101014">
+<link rel="canonical" href="https://movienest-41p.pages.dev/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 <meta property="og:site_name" content="MovieNest"><meta property="og:type" content="website">
-<meta property="og:url" content="https://toolforgehub.github.io/MovieNest/">
-<meta property="og:title" content="MovieNest | Movie Guides & Film Recommendations">
-<meta property="og:description" content="Explore movie genres, cinema guides and thoughtful film recommendations.">
-<meta property="og:image" content="https://toolforgehub.github.io/MovieNest/assets/social-preview.svg">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="MovieNest | Movie Guides & Film Recommendations"><meta name="twitter:description" content="Discover your next movie with original guides and cinema recommendations.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"MovieNest","url":"https://toolforgehub.github.io/MovieNest/","description":"Original movie guides, cinema explainers and film recommendations."}</script>
+<meta property="og:url" content="https://movienest-41p.pages.dev/"><meta property="og:title" content="MovieNest — Discover Great Movies to Watch">
+<meta property="og:description" content="Browse curated movies, explore genres and discover your next watch.">
+<meta property="og:image" content="https://movienest-41p.pages.dev/assets/social-preview.svg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="MovieNest — Discover Great Movies to Watch"><meta name="twitter:description" content="Curated movie picks, genres and film discovery.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"MovieNest","url":"https://movienest-41p.pages.dev/","description":"Curated movie discovery, film picks and original cinema guides.","potentialAction":{"@type":"SearchAction","target":"https://movienest-41p.pages.dev/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 </head>
 <body>
-<header class="topbar"><a class="brand" href="./" aria-label="MovieNest home"><span class="brand-mark">M</span><span>Movie<span class="accent">Nest</span></span></a>
-<nav aria-label="Main navigation"><a href="#explore">Explore</a><a href="#guides">Movie Guides</a><a href="about.html">About</a></nav>
-<a class="settings-btn" href="#guides">Explore Guides</a></header>
+<header class="site-header">
+<a class="brand" href="./" aria-label="MovieNest home"><span class="brand-icon">M</span><span>movie<span class="brand-accent">nest</span></span></a>
+<nav class="main-nav" aria-label="Main navigation"><a href="#movies">Discover</a><a href="#genres">Genres</a><a href="#collections">Collections</a><a href="about.html">About</a></nav>
+<a class="header-cta" href="#movies">Find a movie <span>↗</span></a>
+</header>
 <main>
-<section class="hero"><div class="hero-copy"><span class="eyebrow">A HOME FOR MOVIE LOVERS</span><h1>Find a story<br><em>worth watching.</em></h1><p>Explore cinema across genres and industries with clear, original guides designed to help you choose your next watch.</p>
-<form id="search-form" class="search" role="search"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search movie guides and genres…" aria-label="Search movie guides"><button type="submit">Search</button></form>
-<div class="hero-note">Independent film discovery. No movie files or streams hosted here.</div></div><div class="hero-art" aria-hidden="true"><div class="poster-stack"><div class="poster p1">✦</div><div class="poster p2">◈</div><div class="poster p3">✧</div><div class="poster p4">M</div></div><div class="art-caption">Explore. Discover. Enjoy.</div></div></section>
-<section id="explore" class="movie-section"><div class="section-heading"><div><span class="eyebrow">EXPLORE CINEMA</span><h2>Discover by film industry</h2></div><span class="section-tag">START EXPLORING</span></div>
-<div class="guide-grid">
-<a class="guide-card" href="hollywood-movies.html"><span class="guide-icon">✦</span><h3>Hollywood Movies</h3><p>Explore American cinema, major genres and ways to find films that fit your mood.</p><span class="read-link">Explore Hollywood →</span></a>
-<a class="guide-card" href="bollywood-movies.html"><span class="guide-icon">✧</span><h3>Bollywood Movies</h3><p>A starting point for Hindi-language cinema, from romance and comedy to thrillers.</p><span class="read-link">Explore Bollywood →</span></a>
-<a class="guide-card" href="south-indian-movies.html"><span class="guide-icon">◈</span><h3>South Indian Cinema</h3><p>Get familiar with Tamil, Telugu, Malayalam and Kannada film industries.</p><span class="read-link">Explore South Indian films →</span></a>
+<section class="hero">
+<div class="hero-backdrop" aria-hidden="true"></div>
+<div class="hero-content">
+<div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT MOVIE STARTS HERE</div>
+<h1>Stories worth<br><em>staying in for.</em></h1>
+<p class="hero-copy">From unforgettable classics to modern favourites, find a film that matches your mood.</p>
+<form id="search-form" class="search-bar" role="search"><span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search titles, genres or moods..." aria-label="Search movies"><button type="submit">Search <span>→</span></button></form>
+<div class="hero-foot"><span>Curated picks</span><i></i><span>All-time favourites</span><i></i><span>Made for movie lovers</span></div>
+</div>
+<div class="hero-feature" aria-label="Featured movie: Interstellar">
+<div class="feature-poster poster-art poster-interstellar"><span class="poster-kicker">A FILM BY CHRISTOPHER NOLAN</span><strong>INTER<br>STELLAR</strong><small>THE WORLD IS NOT ENOUGH</small></div>
+<div class="feature-caption"><span class="feature-label">FEATURED PICK</span><strong>Interstellar</strong><span>2014 · Sci-Fi · Adventure</span></div>
+</div>
+<div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+</section>
+
+<section class="content-section" id="movies">
+<div class="section-top"><div><div class="eyebrow">THE MOVIENEST SELECTION</div><h2>Find something <em>to watch.</em></h2><p class="section-intro">A handpicked starting collection of films across genres and eras.</p></div><span class="count-label">12 CURATED PICKS</span></div>
+<div class="toolbar"><div class="filter-list" id="genre-filters" aria-label="Filter by genre"><button class="filter-chip active" data-filter="all">All movies</button><button class="filter-chip" data-filter="sci-fi">Sci-Fi</button><button class="filter-chip" data-filter="thriller">Thriller</button><button class="filter-chip" data-filter="drama">Drama</button><button class="filter-chip" data-filter="action">Action</button><button class="filter-chip" data-filter="animation">Animation</button><button class="filter-chip" data-filter="comedy">Comedy</button></div><span class="results-count" id="results-count">Showing 12 films</span></div>
+<div class="movie-grid" id="movie-grid">
+<button class="movie-card" data-title="Inception" data-year="2010" data-genre="Sci-Fi · Action · Thriller" data-tags="sci-fi action thriller dream mind-bending" data-synopsis="A skilled thief enters the dreams of others to steal secrets. He is offered a chance to erase his past by attempting an almost impossible task: planting an idea in someone's mind." aria-label="View details for Inception"><span class="movie-poster art-inception"><small>THE DREAM IS REAL</small><b>INCEPTION</b><i>2010</i></span><span class="movie-info"><strong>Inception</strong><span>2010 <i>•</i> Sci-Fi / Thriller</span></span></button>
+<button class="movie-card" data-title="The Dark Knight" data-year="2008" data-genre="Action · Crime · Drama" data-tags="action drama crime superhero batman" data-synopsis="Batman faces a criminal mastermind whose chaotic plans push Gotham City and its people to their limits." aria-label="View details for The Dark Knight"><span class="movie-poster art-darkknight"><small>WELCOME TO A WORLD WITHOUT RULES</small><b>THE DARK<br>KNIGHT</b><i>2008</i></span><span class="movie-info"><strong>The Dark Knight</strong><span>2008 <i>•</i> Action / Crime</span></span></button>
+<button class="movie-card" data-title="Interstellar" data-year="2014" data-genre="Sci-Fi · Adventure · Drama" data-tags="sci-fi adventure drama space future" data-synopsis="A team travels beyond familiar boundaries in search of a future for humanity, while one pilot faces the cost of leaving the people he loves." aria-label="View details for Interstellar"><span class="movie-poster art-interstellar"><small>GO BEYOND</small><b>INTER<br>STELLAR</b><i>2014</i></span><span class="movie-info"><strong>Interstellar</strong><span>2014 <i>•</i> Sci-Fi / Drama</span></span></button>
+<button class="movie-card" data-title="Parasite" data-year="2019" data-genre="Thriller · Drama · Comedy" data-tags="thriller drama comedy korean mystery" data-synopsis="A struggling family gradually becomes involved in the lives of a wealthy household, setting off a tense story about class, ambition and hidden truths." aria-label="View details for Parasite"><span class="movie-poster art-parasite"><small>LOOK CLOSER</small><b>PARASITE</b><i>2019</i></span><span class="movie-info"><strong>Parasite</strong><span>2019 <i>•</i> Thriller / Drama</span></span></button>
+<button class="movie-card" data-title="Dune: Part Two" data-year="2024" data-genre="Sci-Fi · Adventure · Drama" data-tags="sci-fi action adventure desert epic" data-synopsis="Paul Atreides joins the Fremen on a journey of survival and destiny as the struggle for Arrakis intensifies." aria-label="View details for Dune: Part Two"><span class="movie-poster art-dune"><small>LONG LIVE THE FIGHTERS</small><b>DUNE<br><sup>PART TWO</sup></b><i>2024</i></span><span class="movie-info"><strong>Dune: Part Two</strong><span>2024 <i>•</i> Sci-Fi / Adventure</span></span></button>
+<button class="movie-card" data-title="Spider-Man: Across the Spider-Verse" data-year="2023" data-genre="Animation · Action · Adventure" data-tags="animation action adventure superhero family" aria-label="View details for Spider-Man: Across the Spider-Verse" data-synopsis="Miles Morales is pulled into a multiverse-spanning adventure and meets a team of Spider-People who disagree about how to protect reality."><span class="movie-poster art-spider"><small>ENTER THE SPIDER-VERSE</small><b>SPIDER<br>VERSE</b><i>2023</i></span><span class="movie-info"><strong>Across the Spider-Verse</strong><span>2023 <i>•</i> Animation / Action</span></span></button>
+<button class="movie-card" data-title="Mad Max: Fury Road" data-year="2015" data-genre="Action · Adventure · Thriller" data-tags="action adventure thriller post apocalyptic" data-synopsis="In a harsh desert wasteland, a lone wanderer joins a daring escape that becomes a relentless fight for freedom." aria-label="View details for Mad Max: Fury Road"><span class="movie-poster art-madmax"><small>WHAT A LOVELY DAY</small><b>MAD<br>MAX</b><i>FURY ROAD · 2015</i></span><span class="movie-info"><strong>Mad Max: Fury Road</strong><span>2015 <i>•</i> Action / Adventure</span></span></button>
+<button class="movie-card" data-title="Knives Out" data-year="2019" data-genre="Mystery · Comedy · Thriller" data-tags="mystery comedy thriller detective whodunit" data-synopsis="A detective investigates the death of a celebrated crime novelist, uncovering secrets and conflicting stories within the family." aria-label="View details for Knives Out"><span class="movie-poster art-knives"><small>A DETECTIVE STORY</small><b>KNIVES<br>OUT</b><i>2019</i></span><span class="movie-info"><strong>Knives Out</strong><span>2019 <i>•</i> Mystery / Comedy</span></span></button>
+<button class="movie-card" data-title="Get Out" data-year="2017" data-genre="Horror · Mystery · Thriller" data-tags="horror mystery thriller psychological" data-synopsis="A weekend visit to meet a girlfriend's family turns unsettling as a young photographer notices something deeply wrong beneath their welcoming surface." aria-label="View details for Get Out"><span class="movie-poster art-getout"><small>JUST BECAUSE YOU'RE INVITED...</small><b>GET<br>OUT</b><i>2017</i></span><span class="movie-info"><strong>Get Out</strong><span>2017 <i>•</i> Horror / Thriller</span></span></button>
+<button class="movie-card" data-title="The Grand Budapest Hotel" data-year="2014" data-genre="Comedy · Adventure · Drama" data-tags="comedy adventure drama quirky" aria-label="View details for The Grand Budapest Hotel" data-synopsis="A legendary hotel concierge and his young protégé become caught up in a story of friendship, inheritance and a changing Europe."><span class="movie-poster art-budapest"><small>A WES ANDERSON PICTURE</small><b>THE GRAND<br>BUDAPEST<br>HOTEL</b><i>2014</i></span><span class="movie-info"><strong>The Grand Budapest Hotel</strong><span>2014 <i>•</i> Comedy / Adventure</span></span></button>
+<button class="movie-card" data-title="Your Name" data-year="2016" data-genre="Animation · Romance · Drama" data-tags="animation romance drama japanese anime" aria-label="View details for Your Name" data-synopsis="Two teenagers who have never met begin mysteriously switching lives, forming a connection that reaches across distance and time." ><span class="movie-poster art-yourname"><small>ONE MORE TIME, PLEASE</small><b>YOUR<br>NAME.</b><i>2016</i></span><span class="movie-info"><strong>Your Name</strong><span>2016 <i>•</i> Animation / Romance</span></span></button>
+<button class="movie-card" data-title="3 Idiots" data-year="2009" data-genre="Comedy · Drama" data-tags="comedy drama bollywood indian friendship" aria-label="View details for 3 Idiots"><span class="movie-poster art-idiots"><small>ALL IS WELL</small><b>3<br>IDIOTS</b><i>2009</i></span><span class="movie-info"><strong>3 Idiots</strong><span>2009 <i>•</i> Comedy / Drama</span></span></button>
+</div>
+<p class="no-results hidden" id="no-results">No movies match that search. Try another title or genre.</p>
+</section>
+
+<section class="genre-section" id="genres"><div class="section-top"><div><div class="eyebrow">PICK YOUR MOOD</div><h2>Browse by <em>genre.</em></h2></div></div><div class="genre-grid">
+<a href="#movies" data-genre-link="action" class="genre-tile genre-action"><span>01 / HIGH ENERGY</span><strong>Action</strong><i>→</i></a>
+<a href="#movies" data-genre-link="thriller" class="genre-tile genre-thriller"><span>02 / KEEP GUESSING</span><strong>Thriller</strong><i>→</i></a>
+<a href="#movies" data-genre-link="sci-fi" class="genre-tile genre-scifi"><span>03 / BEYOND REALITY</span><strong>Sci-Fi</strong><i>→</i></a>
+<a href="#movies" data-genre-link="drama" class="genre-tile genre-drama"><span>04 / FEEL EVERY MOMENT</span><strong>Drama</strong><i>→</i></a>
+<a href="#movies" data-genre-link="animation" class="genre-tile genre-animation"><span>05 / WORLDS OF WONDER</span><strong>Animation</strong><i>→</i></a>
+<a href="#movies" data-genre-link="comedy" class="genre-tile genre-comedy"><span>06 / LIGHTEN THE MOOD</span><strong>Comedy</strong><i>→</i></a>
 </div></section>
-<section id="guides" class="movie-section"><div class="section-heading"><div><span class="eyebrow">EDITORIAL PICKS</span><h2>Movie guides & recommendations</h2></div><span class="section-tag">READ & DISCOVER</span></div>
-<div class="guide-grid" id="guide-list">
-<a class="guide-card" data-search="thriller suspense mystery crime movies" href="best-thriller-movies.html"><span class="guide-icon">⌁</span><h3>How to Choose a Great Thriller</h3><p>Understand suspense, mystery and crime thrillers—and find the style you enjoy.</p><span class="read-link">Read the guide →</span></a>
-<a class="guide-card" data-search="science fiction sci fi space future time travel" href="best-sci-fi-movies.html"><span class="guide-icon">◎</span><h3>A Beginner’s Guide to Sci‑Fi</h3><p>From space adventures to thoughtful stories about technology and time.</p><span class="read-link">Read the guide →</span></a>
-<a class="guide-card" data-search="movie genres guide action comedy drama horror romance animation" href="movie-genres-guide.html"><span class="guide-icon">▤</span><h3>Movie Genres Explained</h3><p>A simple guide to popular film genres, their differences and what to expect.</p><span class="read-link">Read the guide →</span></a>
-</div><p id="no-results" class="empty hidden">No matching guides. Try another search.</p></section>
-<section class="discovery-note"><div class="note-icon">✦</div><div><h3>Discover responsibly.</h3><p>MovieNest publishes independent editorial guides and links to official third-party sources. We do not host or distribute copyrighted films.</p></div></section>
+
+<section class="collection-section" id="collections"><div class="section-top"><div><div class="eyebrow">EXPLORE MORE CINEMA</div><h2>Stories from <em>everywhere.</em></h2></div></div><div class="collection-grid">
+<a href="hollywood-movies.html" class="collection-card"><span class="collection-symbol">✦</span><span><b>Hollywood</b><small>Explore American cinema</small></span><i>↗</i></a>
+<a href="bollywood-movies.html" class="collection-card"><span class="collection-symbol">✺</span><span><b>Bollywood</b><small>Discover Hindi-language films</small></span><i>↗</i></a>
+<a href="south-indian-movies.html" class="collection-card"><span class="collection-symbol">◈</span><span><b>South Indian Cinema</b><small>Tamil, Telugu, Malayalam & Kannada</small></span><i>↗</i></a>
+<a href="best-thriller-movies.html" class="collection-card"><span class="collection-symbol">⌁</span><span><b>Thriller Guide</b><small>Suspense, mystery and crime</small></span><i>↗</i></a>
+<a href="best-sci-fi-movies.html" class="collection-card"><span class="collection-symbol">◎</span><span><b>Sci-Fi Guide</b><small>Space, time and future worlds</small></span><i>↗</i></a>
+<a href="movie-genres-guide.html" class="collection-card"><span class="collection-symbol">▤</span><span><b>Movie Genres</b><small>Find the style you love</small></span><i>↗</i></a>
+</div></section>
+<section class="editorial-note"><div class="note-mark">MN</div><div><b>Made for movie discovery.</b><p>MovieNest is an independent editorial guide. Film details are provided for discovery; we do not host, stream or distribute movies.</p></div></section>
 </main>
-<footer><a class="brand" href="./"><span class="brand-mark">M</span><span>Movie<span class="accent">Nest</span></span></a><p>Independent movie guides and cinema discovery.</p><div class="footer-links"><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></div><small>MovieNest is an independent editorial website and is not affiliated with film studios or streaming services. All trademarks belong to their respective owners.</small></footer>
+<footer class="site-footer"><a class="brand" href="./"><span class="brand-icon">M</span><span>movie<span class="brand-accent">nest</span></span></a><p>Good stories. Great nights.</p><div class="footer-links"><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></div><small>MovieNest is an independent movie discovery website and is not affiliated with film studios or streaming services. All trademarks belong to their respective owners.</small></footer>
+
+<div class="modal-backdrop hidden" id="movie-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="movie-modal"><button class="modal-close" id="modal-close" aria-label="Close movie details">×</button><div class="modal-poster" id="modal-poster"></div><div class="modal-content"><span class="eyebrow">MOVIENEST FILM GUIDE</span><h2 id="modal-title"></h2><p class="modal-meta" id="modal-meta"></p><p id="modal-synopsis"></p><p class="modal-disclaimer">MovieNest provides editorial discovery information only. Check official services for current availability.</p><button class="modal-done" id="modal-done">Back to movies</button></div></div></div>
 <script src="assets/app.js" defer></script>
 </body></html>
